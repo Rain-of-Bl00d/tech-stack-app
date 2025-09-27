@@ -1,0 +1,102 @@
+/* General page */
+.tech-stack-container {
+  min-height: 100vh;
+  padding: 2rem;
+  background-color: #f9fafb;
+  color: #111827;
+  font-family: sans-serif;
+}
+
+/* Header */
+.tech-stack-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.tech-stack-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.tech-stack-header p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Buttons */
+.button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #4f46e5;
+  color: white;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #4338ca;
+}
+
+/* Search */
+.search-input {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+/* Tech cards */
+.tech-card {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 1rem;
+}
+
+.tech-card h3 {
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.tech-card .category {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.tech-card p {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+/* Tags */
+.tag {
+  display: inline-block;
+  margin-right: 0.3rem;
+  margin-top: 0.3rem;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  background-color: #e5e7eb;
+  border-radius: 0.5rem;
+}
+
+/* Footer */
+.footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.8rem;
+  color: #555;
+  display: flex;
+  justify-content: space-between;
+}
+.footer button {
+  background: none;
+  border: none;
+  color: #4f46e5;
+  cursor: pointer;
+  text-decoration: underline;
+}
